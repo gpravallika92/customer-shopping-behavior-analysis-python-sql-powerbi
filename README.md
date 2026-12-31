@@ -6,6 +6,12 @@ This project focuses on analyzing customer shopping behavior to understand purch
 
 The analysis follows an end-to-end data analytics process, starting with data preparation and cleaning, followed by SQL-based analysis and interactive dashboard development.
 
+## Dataset Overview
+
+- **Total Records:** 3,900
+- **Total Columns:** 18
+- **Total Purchase Revenue:** 233,081
+
 ## Project Objectives
 
 - Understand customer purchasing patterns and preferences.
